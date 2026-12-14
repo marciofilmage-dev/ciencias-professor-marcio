@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portal de Ciências do Professor Márcio: conteúdos, explicações, videoaulas, atividades e exercícios para imprimir do 6º ao 9º ano.">
-<title>Ciências | Professor Márcio</title>
+<meta name="description" content="Portal de Ciências do Colégio Estadual José Luiz Gori, com o Professor Márcio: conteúdos, videoaulas e atividades do 6º ao 9º ano.">
+<title>Ciências | Colégio Gori • Professor Márcio</title>
 <style>
 :root{--navy:#102b46;--blue:#176b87;--teal:#1b9a8a;--lime:#d7edc2;--paper:#f4f8fa;--ink:#203040;--muted:#617384;--white:#fff;--line:#dce6eb}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif}
@@ -32,8 +32,8 @@ footer{background:var(--navy);color:#eaf3f5;padding:25px 18px;text-align:center}
 </head>
 <body>
 <header><div class="wrap">
-<div class="topline">Portal de aprendizagem • Ensino Fundamental</div>
-<h1>Ciências com o Professor Márcio</h1>
+<div class="topline">Colégio Estadual José Luiz Gori • Ensino Fundamental</div>
+<h1>Ciências no Colégio Gori</h1>\n<p><strong>Colégio Estadual José Luiz Gori – Ensino Fundamental, Médio e Profissional</strong><br>Professor: Márcio</p>
 <p>Aprender Ciências é observar, investigar, fazer perguntas e compreender o mundo. Explore os conteúdos, assista às videoaulas e pratique com atividades para estudar em casa ou na escola.</p>
 <div class="pills"><span>6º ao 9º ano</span><span>Explicações e exemplos</span><span>Vídeos de apoio</span><span>Atividades para imprimir</span></div>
 </div></header>
@@ -76,7 +76,7 @@ footer{background:var(--navy);color:#eaf3f5;padding:25px 18px;text-align:center}
 </div>
 <p class="muted">Organização curricular de referência: unidades temáticas Matéria e Energia, Vida e Evolução e Terra e Universo, conforme BNCC e Referencial Curricular do Paraná. Consulte o currículo e o planejamento vigente da rede para conferir a distribuição específica de objetos de conhecimento e habilidades.</p></section>
 </main>
-<footer><b>Ciências com o Professor Márcio</b><br>Ensino Fundamental – Anos Finais • Material de apoio pedagógico<br><a href="#inicio">Voltar ao início ↑</a></footer>
+<footer><b>Colégio Estadual José Luiz Gori</b><br>Ciências com o Professor Márcio • Ensino Fundamental – Anos Finais<br>Material de apoio pedagógico<br><a href="#inicio">Voltar ao início ↑</a></footer>
 <script>
 const busca=document.getElementById('busca'),filtro=document.getElementById('filtro'),cards=[...document.querySelectorAll('.card')],anos=[...document.querySelectorAll('.year')],resultado=document.getElementById('resultado');
 function filtrar(){const q=busca.value.toLocaleLowerCase('pt-BR').trim(),ano=filtro.value;let n=0;cards.forEach(c=>{const sec=c.closest('.year'),ok=(ano==='todos'||sec.dataset.year===ano)&&(!q||(c.innerText+' '+c.dataset.title).toLocaleLowerCase('pt-BR').includes(q));c.hidden=!ok;if(ok)n++});anos.forEach(a=>a.hidden=!a.querySelector('.card:not([hidden])'));resultado.textContent=n+' conteúdo(s) encontrado(s).'}
